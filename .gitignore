@@ -1,0 +1,12 @@
+# Dependencies
+node_modules/
+
+# Environment Variables (Secrets)
+.env
+
+# Production Builds
+frontend/dist/
+frontend/build/
+
+# OS Files
+.DS_Store
